@@ -1,10 +1,10 @@
 // HomeyDeck PWA. Talks to the API on the same origin. Signing in sets an
 // HttpOnly session cookie, so the app itself never holds a secret.
 
-const FAST_POLL_MS = 4000; // while someone is using the app
-const SLOW_POLL_MS = 30000; // when it's open but nobody has touched it for a while
+const FAST_POLL_MS = 2500; // while someone is using the app
+const SLOW_POLL_MS = 15000; // when it's open but nobody has touched it for a while
 const WATCH_FOR_MS = 90000; // how long after the last touch the PC is asked to poll fast
-const PAIR_CHECK_MS = 4000;
+const PAIR_CHECK_MS = 2500;
 const PC_STORAGE = "homeydeck.pc";
 
 const PHASES = {
